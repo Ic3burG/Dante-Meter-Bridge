@@ -102,6 +102,18 @@ If Node.js 18 or newer isn't installed, the first-time scripts install the curre
 
 > **macOS:** if the file is blocked as coming from an unidentified developer, open **System Settings → Privacy & Security** and click **Open Anyway**.
 
+### Mac app
+
+To run the bridge as a normal Mac app, with its own window and no Terminal:
+
+```bash
+mac/build.sh
+```
+
+This builds **Dante Meter Bridge.app** and installs it in `/Applications`. It needs Node.js and Xcode (or its Command Line Tools) to build. The finished app has its own copy of both the bridge and Node.js, so run the script again after updating this project. It is signed for use on the Mac that built it, not for sharing.
+
+Quitting the app, or closing its window, stops the bridge. Layouts, preferences and event logs are kept in `~/Library/Application Support/Dante Meter Bridge` (**File → Show Data Folder**). Put a `dante-meter.config.json` there to set options such as `nic`.
+
 ### Command line
 
 ```bash

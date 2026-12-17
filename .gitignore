@@ -42,3 +42,6 @@ custom-layout.json.unreadable
 # Settings changed from the web UI
 preferences.json
 preferences.json.tmp
+
+# Mac app build output
+mac/build/
